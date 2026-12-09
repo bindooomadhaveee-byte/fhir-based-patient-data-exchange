@@ -1,0 +1,9 @@
+{
+  "resourceType": "Patient",
+  "identifier": [{"system": "urn:hospital-a:mrn", "value": "MRN-10023"}],
+  "name": [{"use": "official", "family": "Sharma", "given": ["Anita"]}],
+  "gender": "female",
+  "birthDate": "1988-04-12",
+  "telecom": [{"system": "phone", "value": "+91-9000000000"}],
+  "address": [{"city": "Hyderabad", "state": "Telangana", "country": "IN"}]
+}
